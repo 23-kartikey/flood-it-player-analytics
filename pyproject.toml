@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apppulse-floodit-analytics"
+version = "1.0.0"
+description = "Product analytics workflow for the public Google Flood-It! sample dataset"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.1,<4.0", "matplotlib>=3.8,<4.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

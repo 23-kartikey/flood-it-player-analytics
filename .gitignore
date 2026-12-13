@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env
+
+# Local data exports and generated files
+data/raw/*.csv
+data/processed/*.csv
+reports/*.csv
+reports/*.json
+reports/*.md
+reports/charts/*.png
+
+# Power BI local files
+*.pbix
+*.pbit
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.#*
+.vscode/
+.idea/
